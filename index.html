@@ -1,0 +1,232 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Vitor Scout · Análises</title>
+  <meta name="description" content="Portfólio de análises de Vitor Cunha (@ovitorscout): scout, análise de desempenho e tática com dados.">
+  <meta property="og:title" content="Vitor Scout · Portfólio de análises">
+  <meta property="og:description" content="Scout, análise de desempenho e tática com dados.">
+  <meta property="og:image" content="assets/logo.jpg">
+  <link rel="icon" href="assets/icone.png">
+  <link rel="apple-touch-icon" href="assets/icone-180.png">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Chakra+Petch:wght@500;600;700&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="assets/style.css">
+</head>
+<body>
+  <header class="topo">
+    <div class="wrap">
+      <a class="marca" href="#inicio"><img src="assets/icone.png" alt="">OVITORSCOUT</a>
+      <nav class="nav" aria-label="Seções">
+        <a href="#cases">Análises</a>
+        <a href="#dashboard">Dashboard</a>
+        <a href="#projetos">Projetos</a>
+        <a href="#sobre">Sobre</a>
+        <a href="#contato">Contato</a>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <section class="hero" id="inicio">
+      <div class="wrap">
+        <div>
+          <p class="rotulo">Vitor Cunha · Portfólio de análises</p>
+          <h1>Scout e análise de desempenho com <span>dados</span></h1>
+          <p class="frase">Sou analista de dados há 8 anos e analiso futebol com o mesmo método: o número mostra onde olhar, o vídeo explica o que acontece e o relatório ajuda a decidir.</p>
+          <div class="selos">
+            <span class="selo"><b>MBA</b> Análise de Desempenho · CBF Academy</span>
+            <span class="selo"><b>8 anos</b> em BI</span>
+            <span class="selo"><b>15,6 mil</b> no @ovitorscout</span>
+          </div>
+          <div class="acoes">
+            <a class="botao" href="#cases">Ver análises</a>
+            <a class="botao fantasma" href="dashboard-liga-scout.html">Dashboard de scout</a>
+          </div>
+        </div>
+        <div class="hero-foto"><img src="assets/vitor.jpg" alt="Foto de Vitor Cunha"></div>
+      </div>
+    </section>
+
+    <section id="cases">
+      <div class="wrap">
+        <div class="cabeca-secao">
+          <p class="rotulo">Análises</p>
+          <h2 class="titulo-secao">Análises publicadas</h2>
+          <p class="sub">Análises de jogadores com dados e leitura tática, publicadas no @ovitorscout. Toque no play para assistir aqui mesmo.</p>
+        </div>
+        <div class="grade cases" id="lista-cases"></div>
+      </div>
+    </section>
+
+    <section id="dashboard">
+      <div class="wrap">
+        <div class="cabeca-secao">
+          <p class="rotulo">Demonstração</p>
+          <h2 class="titulo-secao">Dashboard de scout</h2>
+          <p class="sub">Como eu monto o relatório de um jogador: métricas por 90 minutos, percentil dentro da posição, pontos fortes, pontos a melhorar e recomendação.</p>
+        </div>
+        <div class="demo">
+          <div class="card">
+            <div id="demo-cabeca" style="display:flex;justify-content:space-between;align-items:baseline;gap:12px;margin-bottom:18px"></div>
+            <div class="atributos" id="demo-atributos"></div>
+            <div class="legenda-faixas">
+              <span><i class="f-alto"></i>70 ou mais</span><span><i class="f-medio"></i>40 a 69</span><span><i class="f-baixo"></i>abaixo de 40</span>
+            </div>
+          </div>
+          <div class="card" style="display:flex;flex-direction:column;gap:16px">
+            <h3>O que tem no relatório</h3>
+            <ul class="lista">
+              <li>Ficha, minutos e tamanho da amostra</li>
+              <li>Atributos por grupo (finalização, criação, passe, drible, duelos e defesa)</li>
+              <li>20 métricas por 90 minutos com percentil e mediana da posição</li>
+              <li>Pontos fortes e pontos a melhorar ligados a um número</li>
+              <li>Produção rodada a rodada, encaixe e recomendação</li>
+            </ul>
+            <div class="aviso">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><circle cx="12" cy="12" r="10"/><path d="M12 8v5M12 16h.01"/></svg>
+              <span>Dados fictícios: base Liga Scout, criada para o curso de Power BI para futebol. Jogador e clube não existem.</span>
+            </div>
+            <div><a class="botao" href="dashboard-liga-scout.html">Abrir dashboard completo</a></div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section id="projetos">
+      <div class="wrap">
+        <div class="cabeca-secao">
+          <p class="rotulo">Projetos e parcerias</p>
+          <h2 class="titulo-secao">O que eu faço</h2>
+          <p class="sub">Trabalho com clubes, agentes, atletas e empresas de scout. Cada projeto é montado para a pergunta que precisa ser respondida.</p>
+        </div>
+        <div class="grade servicos">
+          <article class="card">
+            <h3>Scout de jogadores</h3>
+            <p>Relatório individual com dados por 90 minutos, percentil por posição e análise de vídeo por fase do jogo, com o minuto de cada lance.</p>
+          </article>
+          <article class="card">
+            <h3>Análise de desempenho</h3>
+            <p>Leitura de partidas e da temporada do time ou do atleta: o que melhorou, o que caiu e o que os números explicam.</p>
+          </article>
+          <article class="card">
+            <h3>Análise tática e de adversário</h3>
+            <p>Como o rival constrói, pressiona e se defende, com os pontos para explorar e os que precisam de cuidado.</p>
+          </article>
+          <article class="card">
+            <h3>Dashboards de scout</h3>
+            <p>Painéis em Power BI para clube, agente ou atleta: ranking, percentil por posição e ficha do jogador em um só lugar.</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section id="sobre">
+      <div class="wrap">
+        <div class="cabeca-secao">
+          <p class="rotulo">Sobre</p>
+          <h2 class="titulo-secao">Vitor Cunha</h2>
+          <p class="sub">Analista de dados e de desempenho, de Uberlândia (MG). Junto a parte técnica do BI com a leitura do jogo.</p>
+        </div>
+        <div class="sobre">
+          <div class="card linha-tempo">
+            <div class="item-tempo"><span class="quando">Formação</span><div><b>MBA em Análise de Desempenho</b><span>CBF Academy</span></div></div>
+            <div class="item-tempo"><span class="quando">Dados</span><div><b>8 anos em Business Intelligence</b><span>Modelagem, SQL, dashboards e automação</span></div></div>
+            <div class="item-tempo"><span class="quando">Scout</span><div><b>Dashboards de scout em Power BI</b><span>Com dados de plataforma de scout (Wyscout)</span></div></div>
+            <div class="item-tempo"><span class="quando">Conteúdo</span><div><b>@ovitorscout</b><span>Análise tática e de dados para 15,6 mil seguidores</span></div></div>
+          </div>
+          <div class="card" style="display:grid;gap:18px;align-content:start">
+            <div>
+              <h3>Ferramentas</h3>
+              <div class="tags" style="margin-top:10px">
+                <span class="tag">Power BI</span><span class="tag">DAX</span><span class="tag">SQL</span><span class="tag">Python</span><span class="tag">Oracle Analytics Cloud</span><span class="tag">Wyscout</span><span class="tag">Excel</span>
+              </div>
+            </div>
+            <div>
+              <h3>Idiomas</h3>
+              <ul class="lista" style="margin-top:10px">
+                <li>Português: nativo</li>
+                <li>Inglês: leitura; conversação básica</li>
+              </ul>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section id="contato">
+      <div class="wrap">
+        <div class="cabeca-secao">
+          <p class="rotulo">Contato</p>
+          <h2 class="titulo-secao">Vamos conversar</h2>
+          <p class="sub">Para projetos, parcerias ou uma análise específica, me chame por e-mail ou mensagem direta.</p>
+        </div>
+        <div class="contatos">
+          <a class="contato" href="mailto:vcunha71@gmail.com">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><rect x="3" y="5" width="18" height="14" rx="2"/><path d="m3 7 9 6 9-6"/></svg>
+            <span><small>E-mail</small>vcunha71@gmail.com</span>
+          </a>
+          <a class="contato" href="https://www.instagram.com/ovitorscout/" target="_blank" rel="noopener">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><rect x="3" y="3" width="18" height="18" rx="5"/><circle cx="12" cy="12" r="4"/><circle cx="17.5" cy="6.5" r=".8" fill="currentColor"/></svg>
+            <span><small>Instagram</small>@ovitorscout</span>
+          </a>
+          <a class="contato" href="https://www.linkedin.com/in/vitor-cunha/" target="_blank" rel="noopener">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><rect x="3" y="3" width="18" height="18" rx="3"/><path d="M8 10v7M8 7v.01M12 17v-4a2 2 0 0 1 4 0v4M12 10v7"/></svg>
+            <span><small>LinkedIn</small>in/vitor-cunha</span>
+          </a>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="rodape">
+    <div class="wrap">
+      <span>© <span id="ano"></span> Vitor Cunha · @ovitorscout</span>
+      <span>Vídeos hospedados no Instagram. Dashboard de demonstração com dados fictícios (Liga Scout).</span>
+    </div>
+  </footer>
+
+  <script src="dados/cases.js"></script>
+  <script src="dados/demo_jogador.js"></script>
+  <script src="assets/graficos.js"></script>
+  <script>
+    document.getElementById("ano").textContent = new Date().getFullYear();
+
+    // Cards dos cases: o vídeo do Instagram só carrega quando a pessoa aperta o play.
+    const lista = document.getElementById("lista-cases");
+    const codigo = (url) => (url.match(/\/(?:reel|p)\/([^/?#]+)/) || [])[1];
+    window.CASES.forEach((c) => {
+      const card = document.createElement("article");
+      card.className = "card case";
+      card.innerHTML = `
+        <div class="case-midia">
+          <div class="case-capa">
+            <img src="assets/logo.jpg" alt="" loading="lazy">
+            <span class="jogador">${c.jogador}</span>
+            <button class="play" type="button" aria-label="Assistir análise do jogador ${c.jogador}">
+              <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M7 4.5v15l13-7.5z"/></svg>
+            </button>
+          </div>
+        </div>
+        <div class="case-corpo">
+          <h3>Análise do jogador ${c.jogador}</h3>
+          <div class="case-links"><a href="${c.url}" target="_blank" rel="noopener">Abrir no Instagram ↗</a></div>
+        </div>`;
+      card.querySelector(".play").addEventListener("click", () => {
+        const midia = card.querySelector(".case-midia");
+        midia.innerHTML = `<iframe src="https://www.instagram.com/reel/${codigo(c.url)}/embed/" title="Análise do jogador ${c.jogador}" loading="lazy" allowfullscreen scrolling="no"></iframe>`;
+      });
+      lista.appendChild(card);
+    });
+
+    // Prévia do dashboard
+    const d = window.DEMO_JOGADOR;
+    document.getElementById("demo-cabeca").innerHTML =
+      `<div><h3 style="margin:0">${d.jogador}</h3><span style="color:var(--ink-2);font-size:14px">${d.posicao} · ${d.time} · ${d.idade} anos</span></div>
+       <span style="color:var(--muted);font-size:13px;white-space:nowrap">${d.minutos.toLocaleString("pt-BR")} min</span>`;
+    VS.atributos(document.getElementById("demo-atributos"), d);
+  </script>
+</body>
+</html>

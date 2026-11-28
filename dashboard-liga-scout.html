@@ -1,0 +1,121 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Dashboard de Scout · Vitor Scout</title>
+  <meta name="description" content="Demonstração de relatório de scout com dados fictícios da base Liga Scout.">
+  <link rel="icon" href="assets/icone.png">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Chakra+Petch:wght@500;600;700&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="assets/style.css">
+</head>
+<body>
+  <header class="topo">
+    <div class="wrap">
+      <a class="marca" href="index.html"><img src="assets/icone.png" alt="">OVITORSCOUT</a>
+      <nav class="nav" aria-label="Seções">
+        <a href="index.html#cases">Análises</a>
+        <a href="index.html#projetos">Projetos</a>
+        <a href="index.html#sobre">Sobre</a>
+        <a href="index.html#contato">Contato</a>
+      </nav>
+    </div>
+  </header>
+
+  <main class="dash">
+    <div class="wrap">
+      <a class="voltar" href="index.html#dashboard">← Voltar ao portfólio</a>
+      <div class="aviso" style="margin-bottom:18px">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><circle cx="12" cy="12" r="10"/><path d="M12 8v5M12 16h.01"/></svg>
+        <span><b style="color:var(--ink)">Demonstração com dados fictícios.</b> Base Liga Scout 2026, criada para o curso de Power BI para futebol. Jogador, clube e números não são reais.</span>
+      </div>
+
+      <div class="dash-grid">
+        <div class="painel c5">
+          <div class="ficha">
+            <div class="avatar" id="iniciais"></div>
+            <div>
+              <h1 id="nome"></h1>
+              <div class="meta" id="meta"></div>
+              <span class="recomendacao" id="recomendacao"></span>
+            </div>
+          </div>
+          <div class="numeros" id="numeros"></div>
+        </div>
+
+        <div class="painel c7 resumo">
+          <h2>Resumo</h2>
+          <div id="resumo"></div>
+        </div>
+
+        <div class="painel c6">
+          <h2>Atributos · nota de 1 a 99 dentro da posição</h2>
+          <div class="atributos" id="atributos"></div>
+          <div class="legenda-faixas">
+            <span><i class="f-alto"></i>70 ou mais</span><span><i class="f-medio"></i>40 a 69</span><span><i class="f-baixo"></i>abaixo de 40</span>
+          </div>
+          <div class="metodo" style="margin-top:22px;display:grid;gap:8px">
+            <p><b style="color:var(--ink-2)">Como ler.</b> Cada nota é a média dos percentis das métricas do grupo, comparando só com pontas. 50 é a mediana da posição.</p>
+            <p>FIN finalização · CRI criação · PAS passe · DRI drible · DUE duelos · DEF defesa. Passe o mouse (ou toque) na barra para ver as métricas de cada grupo.</p>
+          </div>
+        </div>
+
+        <div class="painel c6">
+          <h2>O que ele faz de diferente</h2>
+          <div class="destaque" id="destaque"></div>
+          <div class="duas">
+            <div>
+              <h2 style="margin-bottom:12px">Pontos fortes</h2>
+              <ul class="pontos fortes" id="fortes"></ul>
+            </div>
+            <div>
+              <h2 style="margin-bottom:12px">Pontos a melhorar</h2>
+              <ul class="pontos atencao" id="atencao"></ul>
+            </div>
+          </div>
+        </div>
+
+        <div class="painel c12">
+          <h2>Métricas por 90 minutos · percentil entre os pontas da liga</h2>
+          <div class="grupos" id="grupos"></div>
+          <p class="metodo" style="margin-top:14px">A barra mostra o percentil (0 a 100). O traço branco marca a mediana da posição (P50).</p>
+        </div>
+
+        <div class="painel c12">
+          <h2>Produção rodada a rodada · xG + xA</h2>
+          <div class="legenda"><span><i style="background:var(--serie-xg)"></i>xG (gols esperados)</span><span><i style="background:var(--serie-xa)"></i>xA (assistências esperadas)</span></div>
+          <div class="grafico-rodadas" id="rodadas"></div>
+          <details class="tabela">
+            <summary>Ver tabela por rodada</summary>
+            <div class="tabela-rolagem"><table id="tabela-rodadas"></table></div>
+          </details>
+        </div>
+
+        <div class="painel c6">
+          <h2>Encaixe</h2>
+          <div class="resumo" id="encaixe"></div>
+        </div>
+        <div class="painel c6">
+          <h2>Conclusão e recomendação</h2>
+          <div class="resumo" id="conclusao"></div>
+        </div>
+
+        <div class="painel c12 metodo" id="metodo"></div>
+      </div>
+    </div>
+  </main>
+
+  <footer class="rodape">
+    <div class="wrap">
+      <span>Análise: Vitor Cunha · @ovitorscout</span>
+      <span>Fonte: <span id="fonte"></span></span>
+    </div>
+  </footer>
+
+  <script src="dados/demo_jogador.js"></script>
+  <script src="assets/graficos.js"></script>
+  <script src="assets/dashboard.js"></script>
+</body>
+</html>
