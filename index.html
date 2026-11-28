@@ -215,6 +215,7 @@
           <div class="case-links"><a href="${c.url}" target="_blank" rel="noopener">Abrir no Instagram ↗</a></div>
         </div>`;
       card.querySelector(".play").addEventListener("click", () => {
+        if (c.embed === false) { window.open(c.url, "_blank", "noopener"); return; }
         const midia = card.querySelector(".case-midia");
         midia.innerHTML = `<iframe src="https://www.instagram.com/reel/${codigo(c.url)}/embed/" title="Análise do jogador ${c.jogador}" loading="lazy" allowfullscreen scrolling="no"></iframe>`;
       });
